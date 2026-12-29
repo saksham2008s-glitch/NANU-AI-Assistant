@@ -1,6 +1,6 @@
-# NANU AI Assistant 🎙️
+# NANO AI Assistant 🎙️
 
-NANU is a Python-based voice assistant designed to perform basic tasks using voice commands.
+NANO is a Python-based voice assistant designed to perform basic tasks using voice commands.
 
 ## 🚀 Features
 
@@ -43,7 +43,7 @@ NANU is a Python-based voice assistant designed to perform basic tasks using voi
 Run the following command:
 
 ```bash
-python nanu.py
+python nano.py
 ```
 
 Allow microphone access and start giving voice commands.
