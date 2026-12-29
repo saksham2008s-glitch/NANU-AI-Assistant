@@ -81,10 +81,10 @@ def presscommand(c):
 
 
 if __name__ == "__main__":
-    speak("initializing NANU...")
+    speak("initializing NANO...")
 
     while True:
-        print("Listening for NANU...")
+        print("Listening for NANO...")
 
         try:
             with sr.Microphone() as source:
@@ -94,7 +94,7 @@ if __name__ == "__main__":
             word = recognizer.recognize_google(audio).lower()
             print("You said:", word)
 
-            if(word.lower()=="nanu"):
+            if(word.lower()=="nano"):
                 speak("Yes")
             
             with sr.Microphone() as source:
