@@ -8,7 +8,7 @@ NANO is a Python-based voice assistant designed to perform basic tasks using voi
 - Text-to-speech responses using pyttsx3.
 - Opens websites like Google, YouTube, Facebook and LinkedIn.
 - Plays songs using a custom music library.
-- Wake-word activation using "NANU".
+- Wake-word activation using "NANO".
 
 ## 🛠️ Technologies Used
 
@@ -29,7 +29,7 @@ NANO is a Python-based voice assistant designed to perform basic tasks using voi
 2. Navigate to the project folder:
 
    ```bash
-   cd NANU-AI-Assistant
+   cd NANO-AI-Assistant
    ```
 
 3. Install dependencies:
@@ -59,4 +59,4 @@ Allow microphone access and start giving voice commands.
 
 Created as a Python learning and development project.
 
-**Project Name:** NANU AI Assistant
+**Project Name:** NANO AI Assistant
