@@ -7,7 +7,7 @@ import json
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
-newsapi = "fd9f1a8402d84047afd979bdd698c2d6"
+newsapi = "API"
 
 
 def speak(text):
@@ -19,7 +19,7 @@ def speak(text):
 
 from google import genai
 
-client = genai.Client(api_key="AQ.Ab8RN6LDtC3l4nPDZBVf2iZcJCjUj6UPy3PngdAyxsgqhHiK9w")
+client = genai.Client(api_key="API")
 
 def aiProcess(command):
 
